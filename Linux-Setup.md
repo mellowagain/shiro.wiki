@@ -23,14 +23,14 @@ The following dependencies are not available on the official repositories and ne
 
 * `HinnantDate`
 	```bash
-	$ git clone https://github.com/HowardHinnant/date.git && \
+	# git clone https://github.com/HowardHinnant/date.git && \
       mkdir -p /usr/include/date && \
       cp date/include/date/date.h /usr/include/date/ && \
 	  rm -rf date/
 	```
 * `sqlpp11`
 	```bash
-	$ git clone https://github.com/rbock/sqlpp11.git && \
+	# git clone https://github.com/rbock/sqlpp11.git && \
       mkdir -p sqlpp11/build && \
       cd sqlpp11/build && \
       cmake -DENABLE_TESTS=Off .. && \
@@ -41,7 +41,7 @@ The following dependencies are not available on the official repositories and ne
 	```
 * `sqlpp11-connector-mysql`
 	```bash
-	$ git clone https://github.com/rbock/sqlpp11-connector-mysql.git && \
+	# git clone https://github.com/rbock/sqlpp11-connector-mysql.git && \
       mkdir -p sqlpp11-connector-mysql/build && \
       cd sqlpp11-connector-mysql/build && \
       cmake -DDATE_INCLUDE_DIR=/usr/include/ -DSQLPP11_INCLUDE_DIR=/usr/local/include/ -DENABLE_TESTS=Off .. && \

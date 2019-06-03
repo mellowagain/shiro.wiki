@@ -1,1 +1,1 @@
-.
+Shiro currently successfully compiles on MacOS but does not run because of unimplemented methods [here](https://github.com/Marc3842h/shiro/blob/master/src/native/mac/system_statistics_mac.cc). Once these have been implemented, a Mac guide will be written.

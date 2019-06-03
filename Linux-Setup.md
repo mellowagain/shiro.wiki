@@ -22,14 +22,14 @@ The following dependencies can be installed directly from the official Ubuntu re
 The following dependencies are not available on the official repositories and need to be installed directly from source. A one-liner to quickly do that is provided additionally:
 
 * `HinnantDate`
-	```bash
+	```
 	# git clone https://github.com/HowardHinnant/date.git && \
       mkdir -p /usr/include/date && \
       cp date/include/date/date.h /usr/include/date/ && \
 	  rm -rf date/
 	```
 * `sqlpp11`
-	```bash
+	```
 	# git clone https://github.com/rbock/sqlpp11.git && \
       mkdir -p sqlpp11/build && \
       cd sqlpp11/build && \
@@ -40,7 +40,7 @@ The following dependencies are not available on the official repositories and ne
 	  rm -rf sqlpp11/
 	```
 * `sqlpp11-connector-mysql`
-	```bash
+	```
 	# git clone https://github.com/rbock/sqlpp11-connector-mysql.git && \
       mkdir -p sqlpp11-connector-mysql/build && \
       cd sqlpp11-connector-mysql/build && \
